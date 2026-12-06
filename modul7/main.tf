@@ -21,8 +21,9 @@ resource "azurerm_resource_group" "rg" {
   location = var.location
 
   tags = {
-    student = var.kortnavn
-    course  = "iac"
+    student    = var.kortnavn
+    course     = "iac"
+    managed_by = "pipeline"
   }
 }
 
