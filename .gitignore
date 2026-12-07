@@ -50,3 +50,6 @@ terraform.rc
 # Tillat miljøkonfigurasjon for modul 8
 !modul8/dev.tfvars
 !modul8/prod.tfvars
+
+# Ignorer låsefiler i child-moduler
+modules/**/.terraform.lock.hcl
