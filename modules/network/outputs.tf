@@ -1,0 +1,5 @@
+# Returnerer subnettets ID til root-modulen
+output "subnet_id" {
+  description = "ID-en til subnettet"
+  value       = azurerm_subnet.main.id
+}
